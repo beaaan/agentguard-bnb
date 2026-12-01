@@ -1,0 +1,35 @@
+{
+  "name": "agentguard-bnb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AgentGuard — On-Chain Guardrails, Trust Graph & Live PancakeSwap Pre-Flight Inspector for BNB Chain Agent ID (name.ai)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "compile:contracts": "node scripts/compile-contracts.mjs",
+    "test:contracts": "bun test tests/contract.test.ts",
+    "test:unit": "bun test tests/unit.test.ts",
+    "test": "bun test tests/contract.test.ts tests/unit.test.ts",
+    "deploy:bsc": "node scripts/deploy-bsc.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "viem": "^2.29.2"
+  },
+  "devDependencies": {
+    "@ethereumjs/common": "latest",
+    "@ethereumjs/evm": "latest",
+    "@ethereumjs/util": "latest",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.65.1",
+    "solc": "0.8.26",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
